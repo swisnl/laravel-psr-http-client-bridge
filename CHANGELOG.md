@@ -7,16 +7,17 @@ Updates should follow the [Keep a CHANGELOG](https://keepachangelog.com/) princi
 ## NEXT - YYYY-MM-DD
 
 ### Added
-- Nothing
+- Added support for Guzzle 8 (requires Laravel 13.26 or newer, as older Laravel versions only allow Guzzle 7).
+- Added support for PHP 8.5.
 
 ### Deprecated
 - Nothing
 
 ### Fixed
-- Nothing
+- `sendAsync()` and `requestAsync()` now resolve with a PSR-7 response instead of a Laravel response, and reject on failures (e.g. connection errors) instead of resolving with the exception.
 
 ### Removed
-- Nothing
+- Dropped Laravel 10 and 11 support.
 
 ### Security
 - Nothing
