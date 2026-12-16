@@ -8,6 +8,7 @@ Updates should follow the [Keep a CHANGELOG](https://keepachangelog.com/) princi
 
 ### Added
 - Added support for Guzzle 8 (requires Laravel 13.26 or newer, as older Laravel versions only allow Guzzle 7).
+- Added support for PHP 8.5.
 
 ### Deprecated
 - Nothing
