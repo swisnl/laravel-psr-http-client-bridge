@@ -78,6 +78,13 @@ class Client implements GuzzleClientInterface, PsrClientInterface
             ->send($method, (string) $uri, $options);
     }
 
+    /**
+     * Get a client configuration option.
+     *
+     * This method is part of GuzzleHttp\ClientInterface in Guzzle 7, but was removed from it in Guzzle 8.
+     *
+     * @return mixed
+     */
     public function getConfig(?string $option = null)
     {
         $options = $this->newPendingRequest()->getOptions();

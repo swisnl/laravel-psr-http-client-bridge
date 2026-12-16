@@ -7,7 +7,7 @@ Updates should follow the [Keep a CHANGELOG](https://keepachangelog.com/) princi
 ## NEXT - YYYY-MM-DD
 
 ### Added
-- Nothing
+- Added support for Guzzle 8 (requires Laravel 13.26 or newer, as older Laravel versions only allow Guzzle 7).
 
 ### Deprecated
 - Nothing
