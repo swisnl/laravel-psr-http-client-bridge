@@ -16,7 +16,7 @@ Updates should follow the [Keep a CHANGELOG](https://keepachangelog.com/) princi
 - `sendAsync()` and `requestAsync()` now resolve with a PSR-7 response instead of a Laravel response, and reject on failures (e.g. connection errors) instead of resolving with the exception.
 
 ### Removed
-- Nothing
+- Dropped Laravel 10 and 11 support.
 
 ### Security
 - Nothing
